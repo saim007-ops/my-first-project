@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saim Ahmed — Creative Portfolio</title>
+  <meta name="description" content="Demo portfolio project by Saim Ahmed — brand strategy, creative direction, design and content." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Saim<span>.</span></a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Hello, I am</p>
+      <h1>Saim Ahmed</h1>
+      <p class="tagline">Helping brands grow through strategy, design &amp; content.</p>
+      <p class="hero-text">
+        Co-founder &amp; COO at Techgenix Digital. I work across brand management,
+        creative direction and team leadership to build clean, premium digital experiences.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong data-count="20">0</strong><span>Projects</span></div>
+        <div class="stat"><strong data-count="15">0</strong><span>Clients</span></div>
+        <div class="stat"><strong data-count="5">0</strong><span>Years Experience</span></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        This is a demo portfolio project built with plain HTML, CSS and JavaScript.
+        It shows a simple, responsive one-page layout with a dark-mode toggle,
+        animated counters, project filtering and a working demo contact form —
+        no frameworks, no build step.
+      </p>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Brand Strategy</h3>
+          <p>Positioning, identity and messaging that make a brand easy to remember.</p>
+        </article>
+        <article class="card">
+          <h3>Creative Direction</h3>
+          <p>Clean, premium visuals and campaigns designed to stop the scroll.</p>
+        </article>
+        <article class="card">
+          <h3>Content &amp; Social</h3>
+          <p>Content plans and social media creatives that grow an audience steadily.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all" type="button">All</button>
+        <button class="filter-btn" data-filter="branding" type="button">Branding</button>
+        <button class="filter-btn" data-filter="web" type="button">Web</button>
+        <button class="filter-btn" data-filter="social" type="button">Social</button>
+      </div>
+      <div class="cards" id="projectGrid">
+        <article class="card project" data-category="branding">
+          <h3>Brand Identity Kit</h3>
+          <p>Logo, colour palette and typography system for a local business.</p>
+          <span class="tag">Branding</span>
+        </article>
+        <article class="card project" data-category="web">
+          <h3>Landing Page Design</h3>
+          <p>Responsive one-page website built with HTML, CSS and JavaScript.</p>
+          <span class="tag">Web</span>
+        </article>
+        <article class="card project" data-category="social">
+          <h3>Social Media Campaign</h3>
+          <p>A month of premium, minimal ad creatives for Facebook and Instagram.</p>
+          <span class="tag">Social</span>
+        </article>
+        <article class="card project" data-category="web">
+          <h3>Portfolio Website</h3>
+          <p>This very page — a demo portfolio with dark mode and filtering.</p>
+          <span class="tag">Web</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form id="contactForm" novalidate>
+        <label>
+          Your name
+          <input type="text" id="nameInput" placeholder="e.g. Rahim Uddin" />
+        </label>
+        <label>
+          Your email
+          <input type="email" id="emailInput" placeholder="you@example.com" />
+        </label>
+        <label>
+          Message
+          <textarea id="messageInput" rows="4" placeholder="Tell me about your project..."></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+        <p id="formStatus" class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Saim Ahmed · Demo project built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
